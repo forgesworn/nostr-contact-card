@@ -7,6 +7,8 @@
 
 **One QR or link that makes a stranger a contact, names their box, and starts a bond.**
 
+**Needs:** Node.js 22+ or a browser. Reading a card needs no network (cards are never posted to a relay); Nostr keys to issue one. No money, no account.
+
 A contact card is a signed Nostr event of kind 21641, in the ephemeral
 range and never posted to a relay, carried after `#` in a link or as the
 whole of a QR code. The kind is ephemeral so that a relay which meets a
